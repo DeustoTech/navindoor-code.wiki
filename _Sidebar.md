@@ -1,4 +1,4 @@
-# Software Development Guide 
+# Software Development Guide 
 
 * Getting Started 
 * Project Organization 
