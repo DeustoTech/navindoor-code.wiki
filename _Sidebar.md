@@ -1,1 +1,5 @@
-# Formato de las Clases  
+# Software Development Guide 
+
+* Getting Started 
+* Project Organization 
+ 
